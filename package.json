@@ -9,8 +9,7 @@
   },
   "scripts": {
     "catalog-start": "catalog start",
-    "catalog-build": "catalog build",
-    "preinstall": "node preinstall.js"
+    "catalog-build": "catalog build"
   },
   "repository": {
     "type": "git",
